@@ -41,11 +41,7 @@
 
         <!-- Botón de acceso -->
         <div class="d-grid">
-          <button
-            href="./menu.html"
-            class="btn btn-primary"
-            onclick="validarRut()"
-          >
+          <button class="btn btn-primary" onclick="validarRut()">
             Ingresar
           </button>
         </div>
@@ -94,9 +90,11 @@
               ? "K"
               : dvEsperado.toString();
 
-        // Validar
+        // Validar solo el RUT
         if (dv === dvEsperado) {
           mostrarResultado("✅ RUT válido", "text-success");
+          // Redirigir al menú
+          window.location.href = "./menu.html";
         } else {
           mostrarResultado("❌ RUT inválido", "text-danger");
         }

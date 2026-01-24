@@ -1,38 +1,55 @@
 <!doctype html>
-<html>
+<html lang="es">
   <head>
-    <title>Wallet - Depositar</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alke Wallet - Depositar</title>
     <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
     />
     <style>
-      body {
-        padding: 20px;
-      }
-
-      .container {
-        max-width: 400px;
-        margin: 0 auto;
+      /* Contenedor tipo app */
+      .app-container {
+        max-width: 420px; /* ancho angosto tipo móvil */
+        margin: 40px auto; /* centrado con espacio arriba */
+        background: #f8f9fa; /* fondo claro */
+        border-radius: 12px; /* esquinas redondeadas */
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* sombra ligera */
+        padding: 2rem;
       }
     </style>
   </head>
-  <body>
-    <div class="container">
-      <h2>Depositar</h2>
+  <body class="bg-success-subtle">
+    <!-- Contenedor principal tipo app -->
+    <div class="app-container">
+      <h2 class="text-center text-success fw-bold mb-4">Depositar</h2>
+
       <form>
-        <div class="form-group">
-          <label for="depositAmount">Monto a depositar:</label>
+        <div class="form-floating mb-3">
           <input
             type="number"
             class="form-control"
             id="depositAmount"
-            placeholder="Enter amount"
+            placeholder="Ingrese monto"
           />
+          <label for="depositAmount">Monto a depositar</label>
         </div>
-        <button type="submit" class="btn btn-primary">Realizar depósito</button>
+
+        <div class="d-grid mb-3">
+          <button type="submit" class="btn btn-primary">
+            Realizar depósito
+          </button>
+        </div>
       </form>
-      <a href="menu.html" class="btn btn-secondary">Volver al Menú Principal</a>
+
+      <div class="d-grid">
+        <a href="../INICIO/menu.html" class="btn btn-secondary">
+          Volver al Menú Principal
+        </a>
+      </div>
     </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
